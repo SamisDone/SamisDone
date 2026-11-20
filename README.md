@@ -27,6 +27,15 @@ as it grows.
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://bloop-ptsd.pages.dev/"><img src="assets/bloop.webp" width="100%" alt="Bloop: the home page, a globe of NASA's ocean temperature frame under the line Hear Earth's ocean and rain, with Start listening and a 90-second tour."></a>
+      <h3><a href="https://github.com/PratikDev/bloop">Bloop</a></h3>
+      Plays NASA's Earth imagery as live sound, so ocean heat and rain can be explored by ear, by keyboard, or in braille. I owned the interface and accessibility: the layout down to a 320px phone, captions and Describe mode, the low-vision themes, and Bangla for every string. <b>First runner-up, NASA Space Apps Challenge 2026, Chattogram.</b><br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Web Audio</code><br><br>
+      <a href="https://bloop-ptsd.pages.dev/">Live</a> · <a href="https://github.com/PratikDev/bloop">Code</a> · <a href="https://samonwitasarker.pages.dev/work/bloop">Case study</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://greenlight-ptsd.vercel.app/"><img src="assets/greenlight.gif" width="100%" alt="Greenlight: pressing keys 1, 5, 3 and 6 sends the simulated robot arm to touch each key on the keypad."></a>
       <h3><a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Greenlight</a></h3>
@@ -78,7 +87,7 @@ as it grows.
 
 ## Research
 
-- **ACL 2026, first author.** [Still Loading@DravidianLangTech 2026: Telugu Prompt-Style Recovery using Multilingual Transformers](https://aclanthology.org/2026.dravidianlangtech-1.58/). Placed 7th in the shared task. [Code](https://github.com/Priyontee1713/Still-Loading-Prompt-Recovery-for-LLM-in-Telugu)
+- **ACL 2026, first author.** [Still Loading@DravidianLangTech 2026: Telugu Prompt-Style Recovery using Multilingual Transformers](https://aclanthology.org/2026.dravidianlangtech-1.58/). Placed 7th in the shared task. [Code](https://github.com/priyontee-mojumder/Still-Loading-Prompt-Recovery-for-LLM-in-Telugu)
 - **IEEE ICECTE 2026, peer reviewed.** [A Machine Learning and Explainable AI-Based Multiclass Police Fraud Prediction Scheme with SHAP Based Interpretability](https://ieeexplore.ieee.org/document/11429440). Every prediction comes with its SHAP attribution, so a flagged case traces back to the features that drove it.
 
 ## The portfolio
@@ -110,6 +119,8 @@ whatever proves it, and every project picture is the real, running product.
 </p>
 
 Away from the keyboard I'm President of the CUET MUN Club and Joint General
-Secretary of the CUET Debating Society.
+Secretary of the CUET Debating Society. Every certificate I hold, from hackathons
+and MUN to courses and school olympiads, is on
+[my certificates page](https://samonwitasarker.pages.dev/certificates).
 
-<p align="center"><sub>Every GIF above is a recording of the live project. All 27 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
+<p align="center"><sub>Every picture above is the live project. All 28 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
