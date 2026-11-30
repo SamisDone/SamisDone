@@ -28,7 +28,7 @@ as it grows.
 <table>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://bloop-ptsd.pages.dev/"><img src="assets/bloop.webp" width="100%" alt="Bloop: the home page, a globe of NASA's ocean temperature frame under the line Hear Earth's ocean and rain, with Start listening and a 90-second tour."></a>
+      <a href="https://bloop-ptsd.pages.dev/"><img src="assets/bloop.gif" width="100%" alt="Bloop: the globe of NASA's ocean temperature turns on the home page, Start listening opens the intro, then the needle is moved across the world map with the arrow keys as the temperature and rain readout under it changes."></a>
       <h3><a href="https://github.com/PratikDev/bloop">Bloop</a></h3>
       Plays NASA's Earth imagery as live sound, so ocean heat and rain can be explored by ear, by keyboard, or in braille. I owned the interface and accessibility: the layout down to a 320px phone, captions and Describe mode, the low-vision themes, and Bangla for every string. <b>First runner-up, NASA Space Apps Challenge 2026, Chattogram.</b><br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Web Audio</code><br><br>
@@ -37,34 +37,18 @@ as it grows.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://greenlight-ptsd.vercel.app/"><img src="assets/greenlight.gif" width="100%" alt="Greenlight: pressing keys 1, 5, 3 and 6 sends the simulated robot arm to touch each key on the keypad."></a>
-      <h3><a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Greenlight</a></h3>
-      A robot arm you drive in the browser, six different ways, through one motion pipeline. I wrote the kinematics, the safety gate and every input path. Finalist at IUT Techathon 2026.<br><br>
-      <code>Next.js</code> <code>Three.js</code> <code>TypeScript</code> <code>Gemini API</code><br><br>
-      <a href="https://greenlight-ptsd.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Code</a> · <a href="https://samonwitasarker.pages.dev/work/greenlight">Case study</a>
+      <a href="https://stocktake.web-applications.workers.dev/"><img src="assets/stocktake.gif" width="100%" alt="Stocktake: asking 'What should I reorder this week, and from whom?', the assistant's lookups print one by one, then a linked answer and a proposed order with a Write this draft button."></a>
+      <h3><a href="https://github.com/SamisDone/StockTake">Stocktake</a></h3>
+      Inventory where every unit on hand traces back to an append-only ledger, and the database refuses any write that would make the two disagree. Ask, the assistant, answers through nine typed, read-only tools, so it can look but never change anything. 484 tests.<br><br>
+      <code>Next.js</code> <code>TypeScript</code> <code>Cloudflare D1</code> <code>Workers AI</code><br><br>
+      <a href="https://stocktake.web-applications.workers.dev/">Live demo</a> · <a href="https://github.com/SamisDone/StockTake">Code</a> · <a href="https://samonwitasarker.pages.dev/work/stocktake">Case study</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://resumeforge-sam.netlify.app/"><img src="assets/resumeforge.gif" width="100%" alt="ResumeForge: typing a name, job title and location into the builder updates the live preview beside it."></a>
-      <h3><a href="https://github.com/SamisDone/ResumeForge">ResumeForge</a></h3>
-      A resume builder with a live preview and in-browser PDF export. No account, no upload.<br><br>
-      <code>React</code> <code>Tailwind CSS</code> <code>React Router</code><br><br>
-      <a href="https://resumeforge-sam.netlify.app/">Live</a> · <a href="https://github.com/SamisDone/ResumeForge">Code</a> · <a href="https://samonwitasarker.pages.dev/work/resumeforge">Case study</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://pierrafinal.vercel.app/"><img src="assets/pierra.gif" width="100%" alt="PIERRA: the site switches from French to English, then scrolls to the services."></a>
-      <h3><a href="https://github.com/SamisDone/Pierra">PIERRA</a></h3>
-      Paid client work: a bilingual English and French site for a Montreal exterior design firm, delivered from brief to deployment.<br><br>
-      <code>Next.js</code> <code>Tailwind CSS</code><br><br>
-      <a href="https://pierrafinal.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/Pierra">Code</a> · <a href="https://samonwitasarker.pages.dev/work/pierra">Case study</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://ai-powered-hospital-management-syst.vercel.app/"><img src="assets/medihub.gif" width="100%" alt="MediHub: scrolling the landing page of the hospital platform."></a>
-      <h3><a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">MediHub</a></h3>
-      Hospital management with Gemini-written summaries of medical reports, and separate views for admins, doctors and patients.<br><br>
-      <code>React</code> <code>Node.js</code> <code>Firebase</code> <code>Gemini API</code><br><br>
-      <a href="https://ai-powered-hospital-management-syst.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">Code</a> · <a href="https://samonwitasarker.pages.dev/work/medihub">Case study</a>
+      <a href="https://parked2811.pages.dev/"><img src="assets/parked.gif" width="100%" alt="Parked: Ctrl+N opens the form, a title, progress note and next action are typed, files are dragged in from File Explorer, and Ctrl+S saves the checkpoint to the top of the list."></a>
+      <h3><a href="https://github.com/SamisDone/Parked">Parked</a></h3>
+      A desktop app for Windows and Linux that saves where you stopped, so unfinished work is waiting exactly as you left it. A React interface over a Rust core, one local SQLite database, no account.<br><br>
+      <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
+      <a href="https://parked2811.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Parked">Code</a> · <a href="https://samonwitasarker.pages.dev/work/parked">Case study</a>
     </td>
   </tr>
   <tr>
@@ -81,6 +65,38 @@ as it grows.
       A Chrome extension that saves and restores a whole working session, tab groups intact, in one click. 700+ installs.<br><br>
       <code>JavaScript</code> <code>Chrome APIs</code><br><br>
       <a href="https://chromewebstore.google.com/detail/tabsaver/emjeegpjecaljggipjdaofmlkoolikdk">Chrome Web Store</a> · <a href="https://github.com/SamisDone/TabSaver-New">Code</a> · <a href="https://samonwitasarker.pages.dev/work/tabsaver">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://pierrafinal.vercel.app/"><img src="assets/pierra.gif" width="100%" alt="PIERRA: the site switches from French to English, then scrolls to the services."></a>
+      <h3><a href="https://github.com/SamisDone/Pierra">PIERRA</a></h3>
+      Paid client work: a bilingual English and French site for a Montreal exterior design firm, delivered from brief to deployment.<br><br>
+      <code>Next.js</code> <code>Tailwind CSS</code><br><br>
+      <a href="https://pierrafinal.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/Pierra">Code</a> · <a href="https://samonwitasarker.pages.dev/work/pierra">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://resumeforge-sam.netlify.app/"><img src="assets/resumeforge.gif" width="100%" alt="ResumeForge: typing a name, job title and location into the builder updates the live preview beside it."></a>
+      <h3><a href="https://github.com/SamisDone/ResumeForge">ResumeForge</a></h3>
+      A resume builder with a live preview and in-browser PDF export. No account, no upload.<br><br>
+      <code>React</code> <code>Tailwind CSS</code> <code>React Router</code><br><br>
+      <a href="https://resumeforge-sam.netlify.app/">Live</a> · <a href="https://github.com/SamisDone/ResumeForge">Code</a> · <a href="https://samonwitasarker.pages.dev/work/resumeforge">Case study</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ai-powered-hospital-management-syst.vercel.app/"><img src="assets/medihub.gif" width="100%" alt="MediHub: scrolling the landing page of the hospital platform."></a>
+      <h3><a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">MediHub</a></h3>
+      Hospital management with Gemini-written summaries of medical reports, and separate views for admins, doctors and patients.<br><br>
+      <code>React</code> <code>Node.js</code> <code>Firebase</code> <code>Gemini API</code><br><br>
+      <a href="https://ai-powered-hospital-management-syst.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">Code</a> · <a href="https://samonwitasarker.pages.dev/work/medihub">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://greenlight-ptsd.vercel.app/"><img src="assets/greenlight.gif" width="100%" alt="Greenlight: pressing keys 1, 5, 3 and 6 sends the simulated robot arm to touch each key on the keypad."></a>
+      <h3><a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Greenlight</a></h3>
+      A robot arm you drive in the browser, six different ways, through one motion pipeline. I wrote the kinematics, the safety gate and every input path. Finalist at IUT Techathon 2026.<br><br>
+      <code>Next.js</code> <code>Three.js</code> <code>TypeScript</code> <code>Gemini API</code><br><br>
+      <a href="https://greenlight-ptsd.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Code</a> · <a href="https://samonwitasarker.pages.dev/work/greenlight">Case study</a>
     </td>
   </tr>
 </table>
@@ -106,6 +122,7 @@ whatever proves it, and every project picture is the real, running product.
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=FFE14D">
   <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFE14D">
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=FFE14D">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=FFE14D">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=databricks&logoColor=FFE14D">
   <img alt="React" src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFE14D">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFE14D">
@@ -123,4 +140,4 @@ Secretary of the CUET Debating Society. Every certificate I hold, from hackathon
 and MUN to courses and school olympiads, is on
 [my certificates page](https://samonwitasarker.pages.dev/certificates).
 
-<p align="center"><sub>Every picture above is the live project. All 28 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
+<p align="center"><sub>Every picture above is the live project. All 30 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
