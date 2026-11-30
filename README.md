@@ -135,8 +135,11 @@ whatever proves it, and every project picture is the real, running product.
   <img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Transformers-111111?style=flat-square&logo=huggingface&logoColor=FFE14D">
 </p>
 
-Away from the keyboard I'm President of the CUET MUN Club and Joint General
-Secretary of the CUET Debating Society. Every certificate I hold, from hackathons
+On campus I'm Vice President (Organizing) of the CUET Computer Club, where I run
+its workshops, bootcamps and intra-university events, and General Secretary of
+the development wing of IEEE Computer Society CUET. Away from the keyboard I'm
+President of the CUET MUN Club and Joint General Secretary of the CUET Debating
+Society. Every certificate I hold, from hackathons
 and MUN to courses and school olympiads, is on
 [my certificates page](https://samonwitasarker.pages.dev/certificates).
 
