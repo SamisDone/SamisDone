@@ -36,19 +36,28 @@ as it grows.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <a href="https://stocktake.web-applications.workers.dev/"><img src="assets/stocktake.gif" width="100%" alt="Stocktake: asking 'What should I reorder this week, and from whom?', the assistant's lookups print one by one, then a linked answer and a proposed order with a Write this draft button."></a>
       <h3><a href="https://github.com/SamisDone/StockTake">Stocktake</a></h3>
       Inventory where every unit on hand traces back to an append-only ledger, and the database refuses any write that would make the two disagree. Ask, the assistant, answers through nine typed, read-only tools, so it can look but never change anything. 484 tests.<br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Cloudflare D1</code> <code>Workers AI</code><br><br>
       <a href="https://stocktake.web-applications.workers.dev/">Live demo</a> · <a href="https://github.com/SamisDone/StockTake">Code</a> · <a href="https://samonwitasarker.pages.dev/work/stocktake">Case study</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://parked2811.pages.dev/"><img src="assets/parked.gif" width="100%" alt="Parked: Ctrl+N opens the form, a title, progress note and next action are typed, files are dragged in from File Explorer, and Ctrl+S saves the checkpoint to the top of the list."></a>
       <h3><a href="https://github.com/SamisDone/Parked">Parked</a></h3>
       A desktop app for Windows and Linux that saves where you stopped, so unfinished work is waiting exactly as you left it. A React interface over a Rust core, one local SQLite database, no account.<br><br>
       <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
       <a href="https://parked2811.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Parked">Code</a> · <a href="https://samonwitasarker.pages.dev/work/parked">Case study</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fileverge.pages.dev/"><img src="assets/fileverge.gif" width="100%" alt="Fileverge: two folders are chosen for a backup check, the comparison scans and verifies the files, the results appear and are filtered to the files that are not identical, and a changed text file opens side by side."></a>
+      <h3><a href="https://github.com/SamisDone/Fileverge">Fileverge</a></h3>
+      A desktop app for Windows and Linux that reads two folders or two files in full and tells you exactly what differs, and why. A Rust engine hashes every possible match with SHA-256 and never writes to either side: 100,000 files and 5 GB in 4.3 seconds.<br><br>
+      <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
+      <a href="https://fileverge.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Fileverge">Code</a> · <a href="https://samonwitasarker.pages.dev/work/fileverge">Case study</a>
     </td>
   </tr>
   <tr>
@@ -143,4 +152,4 @@ Society. Every certificate I hold, from hackathons
 and MUN to courses and school olympiads, is on
 [my certificates page](https://samonwitasarker.pages.dev/certificates).
 
-<p align="center"><sub>Every picture above is the live project. All 30 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
+<p align="center"><sub>Every picture above is the live project. All 31 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
