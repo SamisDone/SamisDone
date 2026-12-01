@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://samonwitasarker.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-samonwitasarker.pages.dev-FF5A1F?style=for-the-badge&labelColor=111111"></a>
-  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=341b3faf"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
   <a href="https://www.linkedin.com/in/samonwita-sarker-a87737262/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4C8DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"></a>
   <a href="mailto:sarker.samonwita@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-22C06A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"></a>
 </p>
@@ -55,7 +55,7 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://fileverge.pages.dev/"><img src="assets/fileverge.gif" width="100%" alt="Fileverge: two folders are chosen for a backup check, the comparison scans and verifies the files, the results appear and are filtered to the files that are not identical, and a changed text file opens side by side."></a>
       <h3><a href="https://github.com/SamisDone/Fileverge">Fileverge</a></h3>
-      A desktop app for Windows and Linux that reads two folders or two files in full and tells you exactly what differs, and why. A Rust engine hashes every possible match with SHA-256 and never writes to either side: 100,000 files and 5 GB in 4.3 seconds.<br><br>
+      A desktop app for Windows and Linux that reads two folders or two files in full and tells you exactly what differs, and why. A Rust engine hashes every possible match with SHA-256 and never writes to either side: 100,000 files and 5 GB in 4.3 seconds on a warm cache.<br><br>
       <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
       <a href="https://fileverge.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Fileverge">Code</a> · <a href="https://samonwitasarker.pages.dev/work/fileverge">Case study</a>
     </td>
