@@ -30,7 +30,7 @@ as it grows.
     <td colspan="2" valign="top">
       <a href="https://bloop-ptsd.pages.dev/"><img src="assets/bloop.gif" width="100%" alt="Bloop: the globe of NASA's ocean temperature turns on the home page, Start listening opens the intro, then the needle is moved across the world map with the arrow keys as the temperature and rain readout under it changes."></a>
       <h3><a href="https://github.com/PratikDev/bloop">Bloop</a></h3>
-      Plays NASA's Earth imagery as live sound, so ocean heat and rain can be explored by ear, by keyboard, or in braille. I owned the interface and accessibility: the layout down to a 320px phone, captions and Describe mode, the low-vision themes, and Bangla for every string. <b>First runner-up, NASA Space Apps Challenge 2026, Chattogram.</b><br><br>
+      Plays NASA's ocean temperature and rainfall imagery as live sound, so people who cannot see the maps can explore them by ear, by keyboard or in braille. I owned the interface and accessibility, with the most commits on the team: a keyboard-driven map that a screen reader announces once per move, captions and a Describe mode, low-vision themes, layouts down to a 320px phone, and Bangla for every string. <b>First runner-up, NASA Space Apps Challenge 2026, Chattogram.</b><br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Web Audio</code><br><br>
       <a href="https://bloop-ptsd.pages.dev/">Live</a> · <a href="https://github.com/PratikDev/bloop">Code</a> · <a href="https://samonwitasarker.pages.dev/work/bloop">Case study</a>
     </td>
@@ -39,7 +39,7 @@ as it grows.
     <td colspan="2" valign="top">
       <a href="https://stocktake.web-applications.workers.dev/"><img src="assets/stocktake.gif" width="100%" alt="Stocktake: asking 'What should I reorder this week, and from whom?', the assistant's lookups print one by one, then a linked answer and a proposed order with a Write this draft button."></a>
       <h3><a href="https://github.com/SamisDone/StockTake">Stocktake</a></h3>
-      Inventory where every unit on hand traces back to an append-only ledger, and the database refuses any write that would make the two disagree. Ask, the assistant, answers through nine typed, read-only tools, so it can look but never change anything. 484 tests.<br><br>
+      I rebuilt my PHP course project from the schema up. In the original, stock on hand was a number any screen could overwrite; now every sale, receipt, return, write-off and count is a signed line in an append-only ledger, and the rules are SQLite triggers, so no app bug or hand-written query can get round them. Ask, a streamed LLM assistant, answers through nine typed, read-only tools: the model never writes SQL and links only to records the tools returned, so it is safe to hand to staff. 484 tests, and every push deploys.<br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Cloudflare D1</code> <code>Workers AI</code><br><br>
       <a href="https://stocktake.web-applications.workers.dev/">Live demo</a> · <a href="https://github.com/SamisDone/StockTake">Code</a> · <a href="https://samonwitasarker.pages.dev/work/stocktake">Case study</a>
     </td>
@@ -48,14 +48,14 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://parked2811.pages.dev/"><img src="assets/parked.gif" width="100%" alt="Parked: Ctrl+N opens the form, a title, progress note and next action are typed, files are dragged in from File Explorer, and Ctrl+S saves the checkpoint to the top of the list."></a>
       <h3><a href="https://github.com/SamisDone/Parked">Parked</a></h3>
-      A desktop app for Windows and Linux that saves where you stopped, so unfinished work is waiting exactly as you left it. A React interface over a Rust core, one local SQLite database, no account.<br><br>
+      Saves where you stopped on a piece of work (a note, the next action, and the files and links you had open) so you can pick it up without rebuilding the context. The React interface never touches the database: every read and write goes through a typed Rust command that validates it first. Windows and Linux, no account.<br><br>
       <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
       <a href="https://parked2811.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Parked">Code</a> · <a href="https://samonwitasarker.pages.dev/work/parked">Case study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://fileverge.pages.dev/"><img src="assets/fileverge.gif" width="100%" alt="Fileverge: two folders are chosen for a backup check, the comparison scans and verifies the files, the results appear and are filtered to the files that are not identical, and a changed text file opens side by side."></a>
       <h3><a href="https://github.com/SamisDone/Fileverge">Fileverge</a></h3>
-      A desktop app for Windows and Linux that reads two folders or two files in full and tells you exactly what differs, and why. A Rust engine hashes every possible match with SHA-256 and never writes to either side: 100,000 files and 5 GB in 4.3 seconds on a warm cache.<br><br>
+      Checks whether a copy, such as a backup, really matches its original. Names, sizes and dates can look right while the contents are wrong, so it reads both copies, calls a file identical only when their SHA-256 hashes match, and gives every other file a reason. It never writes to either folder, and compared 100,000 files (5 GB) in 4.3 seconds on a warm cache.<br><br>
       <code>Rust</code> <code>Tauri 2</code> <code>React</code> <code>SQLite</code><br><br>
       <a href="https://fileverge.pages.dev/">Download</a> · <a href="https://github.com/SamisDone/Fileverge">Code</a> · <a href="https://samonwitasarker.pages.dev/work/fileverge">Case study</a>
     </td>
@@ -64,14 +64,14 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://chromewebstore.google.com/detail/riphours/iagjeekneaalapjnnofnifleaiondbbb"><img src="assets/riphours.webp" width="100%" alt="RIPHours: time breakdown by site, daily limits and settings."></a>
       <h3><a href="https://github.com/SamisDone/RIPHours">RIPHours</a></h3>
-      A Chrome extension that tracks your browsing time and makes no network requests, so your history stays on your machine. 500+ installs.<br><br>
+      A Chrome time tracker that makes zero network requests, because most trackers send your whole browsing history to a server. Your data syncs across devices through Chrome's own storage instead of a backend, and a site limit is a hard block. 500+ installs.<br><br>
       <code>JavaScript</code> <code>Chrome APIs</code><br><br>
       <a href="https://chromewebstore.google.com/detail/riphours/iagjeekneaalapjnnofnifleaiondbbb">Chrome Web Store</a> · <a href="https://github.com/SamisDone/RIPHours">Code</a> · <a href="https://samonwitasarker.pages.dev/work/riphours">Case study</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://chromewebstore.google.com/detail/tabsaver/emjeegpjecaljggipjdaofmlkoolikdk"><img src="assets/tabsaver.webp" width="100%" alt="TabSaver: the panel listing a saved session and its tabs."></a>
       <h3><a href="https://github.com/SamisDone/TabSaver-New">TabSaver</a></h3>
-      A Chrome extension that saves and restores a whole working session, tab groups intact, in one click. 700+ installs.<br><br>
+      Saves a working session as a snapshot that keeps its tab groups, which bookmarks flatten, and restores it in one click. 700+ installs.<br><br>
       <code>JavaScript</code> <code>Chrome APIs</code><br><br>
       <a href="https://chromewebstore.google.com/detail/tabsaver/emjeegpjecaljggipjdaofmlkoolikdk">Chrome Web Store</a> · <a href="https://github.com/SamisDone/TabSaver-New">Code</a> · <a href="https://samonwitasarker.pages.dev/work/tabsaver">Case study</a>
     </td>
@@ -103,7 +103,7 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://greenlight-ptsd.vercel.app/"><img src="assets/greenlight.gif" width="100%" alt="Greenlight: pressing keys 1, 5, 3 and 6 sends the simulated robot arm to touch each key on the keypad."></a>
       <h3><a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Greenlight</a></h3>
-      A robot arm you drive in the browser, six different ways, through one motion pipeline. I wrote the kinematics, the safety gate and every input path. Finalist at IUT Techathon 2026.<br><br>
+      Lets a robotics team test a motion change on a 3D arm in the browser before it reaches real hardware. Six inputs, from a joystick to a Gemini voice agent, run through one pipeline: an inverse-kinematics planner, a safety gate, then the executor, so no input can skip the gate. I wrote all of the software. <b>Finalist at IUT Techathon 2026.</b><br><br>
       <code>Next.js</code> <code>Three.js</code> <code>TypeScript</code> <code>Gemini API</code><br><br>
       <a href="https://greenlight-ptsd.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/GreenLight-IUT-Techathon-Hackathon">Code</a> · <a href="https://samonwitasarker.pages.dev/work/greenlight">Case study</a>
     </td>
