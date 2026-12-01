@@ -22,7 +22,7 @@ as it grows.
 
 - **Looking for** software engineering and ML roles: remote, or on site after I graduate in 2027.
 - **Writing** my undergraduate thesis on grapheme-aware Bangla and English scene text recognition: reading text off photographs where Bangla and Latin script share a frame.
-- **Just led** the five-person crawler team for [Cortex](https://github.com/BdREN-Innovation/Cortex), a RAG assistant that crawls a website into a vector database and answers questions with citations, on my industrial attachment at BdREN Innovation, 3 to 21 September 2026. I built the CUET scraper in Python: 735 documents, 382 faculty profiles and 1,106 linked files, each traced back to its source.
+- **Led** the five-person crawler team for [Cortex](https://github.com/BdREN-Innovation/Cortex), a RAG assistant that crawls a website into a vector database and answers questions with citations, on my industrial attachment at BdREN Innovation, 3 to 21 September 2026. I built the CUET scraper in Python: 735 documents, 382 faculty profiles and 1,106 linked files, each traced back to its source.
 - **Before that,** May to August 2026, I authored 70+ long-horizon evaluation tasks for agentic AI at Fleet AI, and QA-reviewed other contributors' tasks before they shipped.
 
 ## Selected work
