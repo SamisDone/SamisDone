@@ -130,18 +130,28 @@ whatever proves it, and every project picture is the real, running product.
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=FFE14D">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=FFE14D">
   <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=FFE14D">
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=FFE14D">
   <img alt="Rust" src="https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=FFE14D">
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-111111?style=flat-square&logo=cplusplus&logoColor=FFE14D">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-111111?style=flat-square&logo=php&logoColor=FFE14D">
   <img alt="SQL" src="https://img.shields.io/badge/SQL-111111?style=flat-square&logo=databricks&logoColor=FFE14D">
   <img alt="React" src="https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFE14D">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=FFE14D">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=FFE14D">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFE14D">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=FFE14D">
+  <img alt="Bun" src="https://img.shields.io/badge/Bun-111111?style=flat-square&logo=bun&logoColor=FFE14D">
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-111111?style=flat-square&logo=openapiinitiative&logoColor=FFE14D">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFE14D">
-  <img alt="Firebase" src="https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=FFE14D">
+  <img alt="SQLite" src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=FFE14D">
+  <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-111111?style=flat-square&logo=cloudflareworkers&logoColor=FFE14D">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFE14D">
+  <img alt="Gemini API" src="https://img.shields.io/badge/Gemini_API-111111?style=flat-square&logo=googlegemini&logoColor=FFE14D">
+  <img alt="Workers AI" src="https://img.shields.io/badge/Workers_AI-111111?style=flat-square&logo=cloudflare&logoColor=FFE14D">
+  <img alt="Claude API" src="https://img.shields.io/badge/Claude_API-111111?style=flat-square&logo=claude&logoColor=FFE14D">
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-111111?style=flat-square">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=FFE14D">
-  <img alt="SHAP" src="https://img.shields.io/badge/SHAP-111111?style=flat-square">
   <img alt="Hugging Face Transformers" src="https://img.shields.io/badge/Transformers-111111?style=flat-square&logo=huggingface&logoColor=FFE14D">
+  <img alt="SHAP" src="https://img.shields.io/badge/SHAP-111111?style=flat-square">
 </p>
 
 On campus I'm Vice President (Organizing) of the CUET Computer Club, where I run
