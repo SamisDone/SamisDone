@@ -9,8 +9,10 @@
   <a href="mailto:sarker.samonwita@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-22C06A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"></a>
 </p>
 
-I study Computer Science and Engineering at CUET in Chattogram, Bangladesh, and
-graduate in 2027. Half my time goes to building software and the other half to
+I'm a full-stack engineer building LLM-backed products end to end: React and
+Next.js front ends, Node.js and Python back ends, and the guardrails, evaluation
+and data pipelines around the model. I study Computer Science and Engineering at
+CUET in Chattogram, Bangladesh, and graduate in 2027. Half my time goes to building software and the other half to
 research on explainable AI and NLP. I like problems where the engineering and
 the reasoning both have to hold up: a model whose predictions you can defend, an
 extension that keeps a promise about your privacy, a schema that stays correct
@@ -20,8 +22,8 @@ as it grows.
 
 - **Looking for** software engineering and ML roles: remote, or on site after I graduate in 2027.
 - **Writing** my undergraduate thesis on grapheme-aware Bangla and English scene text recognition: reading text off photographs where Bangla and Latin script share a frame.
-- **Just led** the five-person crawler team on my industrial attachment at [Cortex, BdREN Innovation](https://github.com/BdREN-Innovation/Cortex), 3 to 21 September 2026. I built the CUET scraper: 735 documents, 382 faculty profiles and 1,106 linked files, each traced back to its source.
-- **Before that,** May to August 2026, I wrote 70+ evaluation tasks for agentic AI at Fleet AI, and reviewed other contributors' tasks before they shipped.
+- **Just led** the five-person crawler team for [Cortex](https://github.com/BdREN-Innovation/Cortex), a RAG assistant that crawls a website into a vector database and answers questions with citations, on my industrial attachment at BdREN Innovation, 3 to 21 September 2026. I built the CUET scraper in Python: 735 documents, 382 faculty profiles and 1,106 linked files, each traced back to its source.
+- **Before that,** May to August 2026, I authored 70+ long-horizon evaluation tasks for agentic AI at Fleet AI, and QA-reviewed other contributors' tasks before they shipped.
 
 ## Selected work
 
