@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://samonwitasarker.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-samonwitasarker.pages.dev-FF5A1F?style=for-the-badge&labelColor=111111"></a>
-  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=341b3faf"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=a1e300c5"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
   <a href="https://www.linkedin.com/in/samonwita-sarker-a87737262/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4C8DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"></a>
   <a href="mailto:sarker.samonwita@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-22C06A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"></a>
 </p>
