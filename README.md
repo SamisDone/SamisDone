@@ -1,5 +1,5 @@
 <a href="https://samonwitasarker.pages.dev">
-  <img src="assets/hello.svg" width="100%" alt="A paper case file with an orange tab waves hello beside a speech bubble that types: Hi, I'm Samonwita. Under it: CSE '27, CUET, open to SWE and ML roles. I build software that ships, and I research how to make a model's predictions explainable.">
+  <img src="assets/hello.svg" width="100%" alt="A paper case file with an orange tab waves hello beside a speech bubble that types: Hi, I'm Samonwita. Under it: CSE '27, CUET, open to SWE and ML roles. I build LLM-backed products end to end, and I research how to make a model's predictions explainable.">
 </a>
 
 <p align="center">
