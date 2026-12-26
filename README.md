@@ -164,4 +164,4 @@ Society. Every certificate I hold, from hackathons
 and MUN to courses and school olympiads, is on
 [my certificates page](https://samonwitasarker.pages.dev/certificates).
 
-<p align="center"><sub>Every picture above is the live project. All 31 projects, with source, are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
+<p align="center"><sub>Every picture above is the live project. All 35 projects are listed at <a href="https://samonwitasarker.pages.dev/repositories">samonwitasarker.pages.dev/repositories</a>.</sub></p>
