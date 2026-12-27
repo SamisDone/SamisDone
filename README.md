@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://samonwitasarker.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-samonwitasarker.pages.dev-FF5A1F?style=for-the-badge&labelColor=111111"></a>
-  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=a939ccc6"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=76ce6ce8"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
   <a href="https://www.linkedin.com/in/samonwita-sarker-a87737262/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4C8DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"></a>
   <a href="mailto:sarker.samonwita@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-22C06A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"></a>
 </p>
@@ -41,7 +41,7 @@ as it grows.
     <td colspan="2" valign="top">
       <a href="https://stocktake.web-applications.workers.dev/"><img src="assets/stocktake.gif" width="100%" alt="Stocktake: asking 'What should I reorder this week, and from whom?', the assistant's lookups print one by one, then a linked answer and a proposed order with a Write this draft button."></a>
       <h3><a href="https://github.com/SamisDone/StockTake">Stocktake</a></h3>
-      I rebuilt my PHP course project from the schema up. In the original, stock on hand was a number any screen could overwrite; now every sale, receipt, return, write-off and count is a signed line in an append-only ledger, and the rules are SQLite triggers, so no app bug or hand-written query can get round them. Ask, a streamed LLM assistant, answers through nine typed, read-only tools: the model never writes SQL and links only to records the tools returned, so it is safe to hand to staff. 484 tests, and every push deploys.<br><br>
+      I rebuilt my PHP course project from the schema up. In the original, stock on hand was a number any screen could overwrite; now every sale, receipt, return, write-off and count is a signed line in an append-only ledger, and the rules are SQLite triggers, so no app bug or hand-written query can get round them. Ask, a streamed LLM assistant, answers through nine typed, read-only tools: the model never writes SQL and links only to records the tools returned, so it is safe to hand to staff. 495 tests, and every push deploys.<br><br>
       <code>Next.js</code> <code>TypeScript</code> <code>Cloudflare D1</code> <code>Workers AI</code><br><br>
       <a href="https://stocktake.web-applications.workers.dev/">Live demo</a> · <a href="https://github.com/SamisDone/StockTake">Code</a> · <a href="https://samonwitasarker.pages.dev/work/stocktake">Case study</a>
     </td>
@@ -66,7 +66,7 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://chromewebstore.google.com/detail/riphours/iagjeekneaalapjnnofnifleaiondbbb"><img src="assets/riphours.webp" width="100%" alt="RIPHours: time breakdown by site, daily limits and settings."></a>
       <h3><a href="https://github.com/SamisDone/RIPHours">RIPHours</a></h3>
-      A Chrome time tracker that makes zero network requests, because most trackers send your whole browsing history to a server. Your data syncs across devices through Chrome's own storage instead of a backend, and a site limit is a hard block. 500+ installs.<br><br>
+      A Chrome time tracker that makes zero network requests, because most trackers send your whole browsing history to a server. Your tracked sites, limits and settings sync through Chrome's own storage instead of a backend, your time history stays on the device, and a site limit is a hard block. 500+ installs.<br><br>
       <code>JavaScript</code> <code>Chrome APIs</code><br><br>
       <a href="https://chromewebstore.google.com/detail/riphours/iagjeekneaalapjnnofnifleaiondbbb">Chrome Web Store</a> · <a href="https://github.com/SamisDone/RIPHours">Code</a> · <a href="https://samonwitasarker.pages.dev/work/riphours">Case study</a>
     </td>
@@ -98,7 +98,7 @@ as it grows.
     <td width="50%" valign="top">
       <a href="https://ai-powered-hospital-management-syst.vercel.app/"><img src="assets/medihub.gif" width="100%" alt="MediHub: scrolling the landing page of the hospital platform."></a>
       <h3><a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">MediHub</a></h3>
-      Hospital management with Gemini-written summaries of medical reports, and separate views for admins, doctors and patients.<br><br>
+      Hospital management with Gemini-written summaries of medical reports, and separate views for admins, doctors and patients. Built with a teammate; 18 of the 21 commits are mine.<br><br>
       <code>React</code> <code>Node.js</code> <code>Firebase</code> <code>Gemini API</code><br><br>
       <a href="https://ai-powered-hospital-management-syst.vercel.app/">Live</a> · <a href="https://github.com/SamisDone/AI-Powered-Hospital-Management-System">Code</a> · <a href="https://samonwitasarker.pages.dev/work/medihub">Case study</a>
     </td>
@@ -141,10 +141,12 @@ whatever proves it, and every project picture is the real, running product.
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=FFE14D">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFE14D">
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=FFE14D">
+  <img alt="Django" src="https://img.shields.io/badge/Django-111111?style=flat-square&logo=django&logoColor=FFE14D">
   <img alt="Bun" src="https://img.shields.io/badge/Bun-111111?style=flat-square&logo=bun&logoColor=FFE14D">
   <img alt="REST APIs" src="https://img.shields.io/badge/REST_APIs-111111?style=flat-square&logo=openapiinitiative&logoColor=FFE14D">
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFE14D">
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=FFE14D">
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-111111?style=flat-square&logo=redis&logoColor=FFE14D">
   <img alt="Cloudflare Workers" src="https://img.shields.io/badge/Cloudflare_Workers-111111?style=flat-square&logo=cloudflareworkers&logoColor=FFE14D">
   <img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFE14D">
   <img alt="Gemini API" src="https://img.shields.io/badge/Gemini_API-111111?style=flat-square&logo=googlegemini&logoColor=FFE14D">
