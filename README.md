@@ -1,10 +1,10 @@
 <a href="https://samonwitasarker.pages.dev">
-  <img src="assets/hello.svg" width="100%" alt="A paper case file with an orange tab waves hello beside a speech bubble that types: Hi, I'm Samonwita. Under it: CSE '27, CUET, open to SWE and ML roles. I build LLM-backed products end to end, and I research how to make a model's predictions explainable.">
+  <img src="assets/hello.svg" width="100%" alt="A paper case file with a pink tab waves hello beside a speech bubble that types: Hi, I'm Samonwita. Under it: CSE '27, CUET, open to full-stack and AI roles, remote. I build LLM-backed products end to end, and I research how to make a model's predictions explainable.">
 </a>
 
 <p align="center">
-  <a href="https://samonwitasarker.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-samonwitasarker.pages.dev-FF5A1F?style=for-the-badge&labelColor=111111"></a>
-  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_CV.pdf?v=1a394592"><img alt="CV" src="https://img.shields.io/badge/CV-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://samonwitasarker.pages.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-samonwitasarker.pages.dev-FF7EB6?style=for-the-badge&labelColor=111111"></a>
+  <a href="https://samonwitasarker.pages.dev/Samonwita_Sarker_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-Download_PDF-FFE14D?style=for-the-badge&labelColor=111111"></a>
   <a href="https://www.linkedin.com/in/samonwita-sarker-a87737262/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-4C8DFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=111111"></a>
   <a href="mailto:sarker.samonwita@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-22C06A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=111111"></a>
 </p>
@@ -20,7 +20,7 @@ as it grows.
 
 ## Right now
 
-- **Looking for** software engineering and ML roles: remote, or on site after I graduate in 2027.
+- **Looking for** full-stack and AI engineering roles: remote, or on site after I graduate in 2027.
 - **Writing** my undergraduate thesis on grapheme-aware Bangla and English scene text recognition: reading text off photographs where Bangla and Latin script share a frame.
 - **Led** the five-person crawler team for [Cortex](https://github.com/BdREN-Innovation/Cortex), a RAG assistant that crawls a website into a vector database and answers questions with citations, on my industrial attachment at BdREN Innovation, 3 to 21 September 2026. I built the CUET scraper in Python: 735 documents, 382 faculty profiles and 1,106 linked files, each traced back to its source.
 - **Before that,** May to August 2026, I authored 70+ long-horizon evaluation tasks for agentic AI at Fleet AI, and QA-reviewed other contributors' tasks before they shipped.
@@ -119,7 +119,7 @@ as it grows.
 
 ## The portfolio
 
-<a href="https://samonwitasarker.pages.dev"><img src="https://raw.githubusercontent.com/SamisDone/Professional-Portfolio-SST/main/docs/home-first-load.webp" width="100%" alt="The portfolio's home page loading: the tabs drop into place, orange tape goes down behind the name while each letter is read into place, and the proof figures print like a receipt."></a>
+<a href="https://samonwitasarker.pages.dev"><img src="https://raw.githubusercontent.com/SamisDone/Professional-Portfolio-SST/main/docs/home-first-load.webp" width="100%" alt="The portfolio's home page loading: the tabs drop into place, pink tape goes down behind the name while each letter is read into place, and the proof figures print like a receipt."></a>
 
 Built on one idea: every claim carries its receipt. Every number on it links to
 whatever proves it, and every project picture is the real, running product.
