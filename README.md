@@ -47,6 +47,15 @@ as it grows.
     </td>
   </tr>
   <tr>
+    <td colspan="2" valign="top">
+      <a href="https://p01--holdfast--vt7f976qdfrm.code.run/"><img src="assets/holdfast.gif" width="100%" alt="Holdfast: Alice and Bob both order the last 5 ladders at the same moment. Bob's order is held for 15 minutes, and Alice's page says that nothing was ordered because 0 are available."></a>
+      <h3><a href="https://github.com/SamisDone/holdfast">Holdfast</a></h3>
+      An ordering API and partner site that never sells stock it does not have. If you check the stock and then save the order, orders sent at the same moment can all go through, so it locks the product rows in PostgreSQL before it counts: of 20 orders placed at once for the last 5 units, exactly 5 are accepted, and with the lock switched off all 20 are. Celery makes the PDF invoices, and if Redis is down the order still confirms and its invoice follows later. 46 Django, 15 front-end and 24 browser tests run on every push.<br><br>
+      <code>Django</code> <code>PostgreSQL</code> <code>Celery</code> <code>Redis</code> <code>Next.js</code><br><br>
+      <a href="https://p01--holdfast--vt7f976qdfrm.code.run/">Live demo</a> · <a href="https://github.com/SamisDone/holdfast">Code</a> · <a href="https://samonwitasarker.pages.dev/work/holdfast">Case study</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://parked2811.pages.dev/"><img src="assets/parked.gif" width="100%" alt="Parked: Ctrl+N opens the form, a title, progress note and next action are typed, files are dragged in from File Explorer, and Ctrl+S saves the checkpoint to the top of the list."></a>
       <h3><a href="https://github.com/SamisDone/Parked">Parked</a></h3>
